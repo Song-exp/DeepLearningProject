@@ -172,3 +172,19 @@ cython_debug/
 # Training corpora are not committed
 *.wp_target
 input.txt
+
+# Gradio cache
+.gradio/
+
+# LaTeX build artifacts
+*.aux
+*.fdb_latexmk
+*.fls
+*.synctex.gz
+*.toc
+*.nav
+*.snm
+latex/**/*.out
+
+# Slurm job output
+slurm-*.out
