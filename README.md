@@ -40,3 +40,7 @@ sbatch -a 1 -p 24_Fall_Student_1 -G1 <script_name>.sh
 ```
 
 the train_transformer.sh file is an example of how to run the training on HPC.
+
+## Data
+
+The training corpora (`input.txt`, `test.wp_target`) are not included in this repository. Notebooks are committed without outputs.
